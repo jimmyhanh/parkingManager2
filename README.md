@@ -1,6 +1,7 @@
 # Parking Manager System - Updated Project Structure
 
 A comprehensive parking management system built with Java Swing and MySQL database, now organized with proper package structure.
+<img width="982" height="689" alt="image" src="https://github.com/user-attachments/assets/0bec96de-a7a3-4a98-bdc4-27f28c8b4f65" />
 
 ## 📁 **New Project Structure**
 
@@ -56,7 +57,7 @@ parking manager/
 - Easy to integrate with IDEs
 - Follows Java best practices
 
-## 🚀 **How to Run the Application**
+## **How to Run the Application**
 
 ### **Method 1: Using the Source Build Script (Recommended)**
 
@@ -94,7 +95,7 @@ This script will:
 3. **Add MySQL Connector JAR** to classpath
 4. **Run** `com.parkingmanager.gui.ParkingManagerGUI`
 
-## 📦 **Package Descriptions**
+##**Package Descriptions**
 
 ### **Model Layer (`com.parkingmanager.model`)**
 - **ParkingSpot.java** - Entity representing parking spots with properties like number, type, availability, and rate
@@ -146,15 +147,15 @@ This script will:
    .\run-source.bat
    ```
 
-## 🎯 **Usage Features**
+## **Usage Features**
 
-- 🚗 **Park vehicles** - Select available spots and enter vehicle details
-- 💰 **Calculate fees** - Automatic hourly rate calculation with minimum 1-hour charge
-- 📊 **Real-time stats** - Available spots, occupied spots, total revenue
-- 🔍 **View data** - Tabular display of all spots and parked vehicles
-- 💾 **Persistent storage** - All data saved to MySQL database
+- **Park vehicles** - Select available spots and enter vehicle details
+- **Calculate fees** - Automatic hourly rate calculation with minimum 1-hour charge
+- **Real-time stats** - Available spots, occupied spots, total revenue
+- **View data** - Tabular display of all spots and parked vehicles
+- **Persistent storage** - All data saved to MySQL database
 
-## 🐛 **Troubleshooting**
+## **Troubleshooting**
 
 1. **Package errors in IDE:**
    - Make sure `src/` is marked as source folder
@@ -168,12 +169,13 @@ This script will:
    - MySQL JAR must be in classpath during both compilation and runtime
    - Use absolute paths if relative paths don't work
 
-## 🔄 **Migration from Old Structure**
+## **Migration from Old Structure**
 
 If you were using the old flat structure:
 1. Use `run-source.bat` instead of `run.bat`
 2. Import statements now include full package names
 3. Main class is now `com.parkingmanager.gui.ParkingManagerGUI`
 4. All source files are in `src/com/parkingmanager/` subdirectories
+
 
 This new structure provides a solid foundation for scaling the application and follows industry best practices for Java application development.
